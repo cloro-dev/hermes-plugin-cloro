@@ -1,6 +1,6 @@
 # cloro web search for Hermes Agent
 
-A [Hermes Agent](https://github.com/NousResearch/hermes-agent) web search backend that gives the built-in `web_search` tool live Google Search results through the [cloro](https://cloro.dev?utm_source=hermes-agent&utm_medium=byok) API.
+A [Hermes Agent](https://github.com/NousResearch/hermes-agent) web search backend that gives the built-in `web_search` tool live Google Search results through the [cloro](https://cloro.com?utm_source=hermes-agent&utm_medium=byok) API.
 
 The plugin is search only. For `web_extract`, keep or choose another extract backend (for example Firecrawl, Tavily or Exa).
 
@@ -16,7 +16,7 @@ Or install from this repository:
 hermes plugins install https://github.com/cloro-dev/hermes-plugin-cloro
 ```
 
-Hermes asks for `CLORO_API_KEY` during the install. Get a key from the [cloro dashboard](https://dashboard.cloro.dev/api-keys?utm_source=hermes-agent&utm_medium=byok).
+Hermes asks for `CLORO_API_KEY` during the install. Get a key from the [cloro dashboard](https://dashboard.cloro.com/api-keys?utm_source=hermes-agent&utm_medium=byok).
 
 ## Use it as the search backend
 

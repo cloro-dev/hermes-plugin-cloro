@@ -13,7 +13,7 @@ provides_middleware: []
 requires_env:
   - name: CLORO_API_KEY
     description: cloro API key
-    url: https://dashboard.cloro.dev/api-keys?utm_source=hermes-agent&utm_medium=byok
+    url: https://dashboard.cloro.com/api-keys?utm_source=hermes-agent&utm_medium=byok
     secret: true
 config_schema:
   api_key:
