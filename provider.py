@@ -12,7 +12,7 @@ from agent.web_search_provider import WebSearchProvider
 
 _ENDPOINT = "https://api.cloro.dev/v1/monitor/google"
 _KEY_ENV = "CLORO_API_KEY"
-_KEY_URL = "https://dashboard.cloro.dev/api-keys?utm_source=hermes-agent&utm_medium=byok"
+_KEY_URL = "https://dashboard.cloro.com/api-keys?utm_source=hermes-agent&utm_medium=byok"
 # cloro opens the live results page during the request, so allow more time than a search index needs.
 _TIMEOUT_SECONDS = 120
 
